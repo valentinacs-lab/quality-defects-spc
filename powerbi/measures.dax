@@ -1,0 +1,5 @@
+Inspeccionadas = SUM(inspecciones[inspeccionadas])
+Defectuosas = SUM(inspecciones[defectuosas])
+Tasa de defectos = DIVIDE([Defectuosas],[Inspeccionadas])
+PPM = [Tasa de defectos]*1000000
+Tasa turno noche = CALCULATE([Tasa de defectos],inspecciones[turno]="Noche")
